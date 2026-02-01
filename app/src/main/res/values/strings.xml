@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LifeCycleProject</string>
+
+    <!-- LOGIN STRINGS -->
+    <string name="hint_login">Entrez votre nom</string>
+    <string name="btn_connect">Connexion</string>
+    <string name="error_empty">Champ obligatoire</string>
+
+    <!-- WELCOME -->
+    <string name="welcome_message">Bonjour %s</string>
+
+    <!-- LIFECYCLE TOASTS -->
+    <string name="app_visible">L\'application devient visible</string>
+    <string name="app_ready">Application prête</string>
+    <string name="app_pause">Perte du focus</string>
+
+    <!-- DIALOGS -->
+    <string name="dialog_bg_title">Arrière-plan</string>
+    <string name="dialog_bg_msg">L\'app est en arrière-plan</string>
+    <string name="dialog_resume_title">Reprise</string>
+    <string name="dialog_resume_msg">Continuer ?</string>
+    <string name="yes">Oui</string>
+    <string name="no">Non</string>
+
+    <!-- LIST DATA -->
+    <string-array name="task_names">
+        <item>Ranger la chambre</item>
+        <item>Faire les courses</item>
+        <item>Étudier le cours Android</item>
+        <item>Préparer le TP</item>
+        <item>Jouer au foot</item>
+    </string-array>
+</resources>
